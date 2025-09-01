@@ -1,8 +1,0 @@
-# Backlog
-
-### Épicos
-
-### User Stories
-
-### 
-
