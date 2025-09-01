@@ -6,7 +6,8 @@ Matéria: Programação de Dispositivos Móveis 1, Fatec SJC
 
 ### Sumário
 
-O desenvolvedor deve fazer, até final da matéria, uma aplicação mobile utilizando React Native que sirva como um marketplace de serviços completa. O sistema deve incluir alguns requisitos do cliente, como um chat interno, geolocalização do usuário e de prestadores de serviços, notificações push, entre outros.
+O desenvolvedor deve fazer, até final da matéria, uma aplicação mobile utilizando React Native que sirva como um marketplace de serviços completa. O sistema deve incluir alguns requisitos do cliente, como um chat interno, geolocalização do usuário e de prestadores de serviços, notificações push, entre outros. O objetivo é conectar clientes, imobiliárias e prestadores de serviços de uma mesma região, permitindo comunicação direta, contratação rápida e gestão eficiente de solicitações e ofertas.
+
 
 ## Requisitos funcionais fornecidos pelo cliente:
 
