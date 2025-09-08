@@ -34,7 +34,7 @@
 **Prioridade:** Alta
 **Estimativa:** 16 SP
 
-#### US-003 — Eu, como visitante, pretendo poder redefinir minha senha caso eu esqueça-a
+#### US-003 — Eu, como qualquer usuário da solução, pretendo poder redefinir minha senha caso eu esqueça-a
 **Descrição:** Sistema de redefinição de senha
 
 **Prioridade:** Baixa
@@ -45,7 +45,7 @@
 
 ### Epic 2 — Categorização de serviços  
 
-#### US-004 — Eu, como cliente, desejo poder ter um busca categorizada pelos diversos tipos de serviços
+#### US-004 — Eu, como cliente ou  imobiliária, desejo poder ter um busca categorizada pelos diversos tipos de serviços
 **Descrição:** Categorização de serviços criados na plataforma.
 
 **Prioridade:** Alta
@@ -64,7 +64,7 @@
 
 ### Epic 3 — Notificações Push
 
-#### US-006 — Eu, enquanto usuário, espero receber propostas para meus serviços via notificações no meu celular
+#### US-006 — Eu, enquanto cliente ou imobiliária, espero receber propostas para meus serviços via notificações no meu celular
 **Descrição:** Sistema de notificações ativado por propostas.
 
 **Prioridade:** Média
@@ -78,7 +78,7 @@
 
 **Estimativa:** 8 SP
 
-#### US-008 — Eu, enquanto prestador ou cliente, quero poder ter algum nivel de controle sobre as notificações
+#### US-008 — Eu, enquanto qualquer usuário, quero poder ter algum nivel de controle sobre as notificações
 **Descrição:** Sistema de controle individual das notificações
 
 **Prioridade:** Baixa
@@ -89,7 +89,7 @@
 
 ### Epic 4 — Chat Interno
 
-#### US-009 — Eu, enquanto usuário, quero poder conversar pela plataforma com um prestador antes de contrata-lo
+#### US-009 — Eu, enquanto qualquer usuário, quero poder conversar pela plataforma com um prestador antes de contrata-lo
 **Descrição:** Chat interno entre clientes e prestadores 
 
 **Prioridade:** Média
@@ -107,14 +107,14 @@
 
 ### Epic 5 — Aplicação segura de métodos de pagamento  
 
-#### US-011 — Eu, enquanto cliente, quero poder fazer o pagamento do prestador via plataforma, com opções de débito, crédito, etc
+#### US-011 — Eu, enquanto cliente ou imobiliária, quero poder fazer o pagamento do prestador via plataforma, com opções de débito, crédito, etc
 **Descrição:** Inserção de APIs de pagamento na solução de forma segura
 
 **Prioridade:** Alta
 
 **Estimativa:** 28 SP
 
-#### US-012 — Eu, como prestador ou cliente, desejo poder ver o histórico das minhas ultimas contratações
+#### US-012 — Eu, enquanto qualquer usuário, desejo poder ver o histórico das minhas ultimas contratações
 **Descrição:** Interface com histórico de contratações
 
 **Prioridade:** Média
