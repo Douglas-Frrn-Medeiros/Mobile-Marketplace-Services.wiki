@@ -130,7 +130,7 @@
 
 **Prioridade:** Alta
 
-**Estimativa:** 28 hrs
+**Estimativa:** 28 SP
 
 
 
@@ -140,13 +140,13 @@
 
 **Prioridade:** Média
 
-**Estimativa:** 42 hrs
+**Estimativa:** 42 SP
 
 #### US-015 — Eu, enquanto cliente, desejo poder buscar imobiliarias que atuem mais próximos de mim utilizando geolocalização do meu aparelho celular.
 
 **Prioridade:** Média
 
-**Estimativa:** 38 hrs
+**Estimativa:** 38 SP
 
 
 ### Tasks e Backlog
