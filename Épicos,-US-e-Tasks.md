@@ -47,7 +47,7 @@
 
 ### Epic 2 — Categorização de serviços  
 
-#### US-004 — Eu, como cliente ou  imobiliária, desejo poder ter um busca categorizada pelos diversos tipos de serviços
+#### US-004 — Eu, como cliente ou  imobiliária, desejo poder definir e categorizar meus serviços entre outros da plataforma
 **Descrição:** Categorização de serviços criados na plataforma.
 
 * Prioridade: Alta
@@ -55,7 +55,7 @@
 * Estimativa: 6 SP
 
 
-#### US-005 — Eu, como prestador, pretendo poder definir e categorizar meus serviços entre outros da plataforma
+#### US-005 — Eu, como prestador, pretendo poder ter um busca categorizada pelos diversos tipos de serviços
 **Descrição:** Criação de serviços com categorização, descrição, entre outros campos essenciais.
 
 * Prioridade: Alta
